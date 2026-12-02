@@ -1,0 +1,1 @@
+{"version":3,"file":"Emprestavel.d.ts","sourceRoot":"","sources":["../../src/interfaces/Emprestavel.ts"],"names":[],"mappings":"AAAA,0DAA0D;AAC1D,MAAM,WAAW,WAAW;IACxB,SAAS,IAAI,MAAM,CAAC;IACpB,SAAS,IAAI,MAAM,CAAC;IACpB,cAAc,IAAI,OAAO,CAAC;IAC1B,oBAAoB,IAAI,IAAI,CAAC;IAC7B,mBAAmB,IAAI,IAAI,CAAC;IAC5B,mBAAmB,IAAI,MAAM,CAAC;CACjC"}

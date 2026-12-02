@@ -1,0 +1,1 @@
+{"version":3,"file":"BibliotecaException.js","sourceRoot":"","sources":["../../src/excecoes/BibliotecaException.ts"],"names":[],"mappings":";;;AAAA,+DAA+D;AAC/D,MAAsB,mBAAoB,SAAQ,KAAK;IACnD,YAAY,QAAgB;QACxB,KAAK,CAAC,QAAQ,CAAC,CAAC;QAChB,IAAI,CAAC,IAAI,GAAG,GAAG,CAAC,MAAM,CAAC,IAAI,CAAC;IAChC,CAAC;CACJ;AALD,kDAKC"}
